@@ -1,0 +1,15 @@
+# Your settings and app passwords: never commit
+.env
+# Logs and outputs the scripts write
+data/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.webui_secret_key
+
+# The organizer writes these into the folder it tidies
+plan.json
+.organize_undo.log

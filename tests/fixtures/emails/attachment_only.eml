@@ -1,0 +1,14 @@
+Content-Type: multipart/mixed; boundary="===============8044480479230435477=="
+MIME-Version: 1.0
+From: scan@office.example
+Subject: Scanned document
+Date: Tue, 24 Nov 2026 10:00:00 +0200
+
+--===============8044480479230435477==
+Content-Type: application/octet-stream; Name="scan.pdf"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQgZmFrZQ==
+
+--===============8044480479230435477==--
